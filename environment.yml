@@ -1,0 +1,10 @@
+name: genomics-cli
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bash
+  - samtools
+  - bedtools
+  - bcftools
+  - htslib
